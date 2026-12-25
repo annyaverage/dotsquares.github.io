@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1481" data-name="Rectangle 1481" width="20" height="20" transform="translate(7496 -1841)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_232" data-name="Mask Group 232" transform="translate(-7496 1841)" clip-path="url(#clip-path)">
+    <path id="code-pull-request-svgrepo-com" d="M4.815,6.629A1.815,1.815,0,1,0,3,4.815,1.815,1.815,0,0,0,4.815,6.629Zm0,0v5.807m0,0A1.815,1.815,0,1,0,6.629,14.25,1.815,1.815,0,0,0,4.815,12.436Zm9.436,0v-5.3a3.606,3.606,0,0,0-.158-1.53,1.451,1.451,0,0,0-.634-.634,3.606,3.606,0,0,0-1.53-.158h-2.4m4.718,7.621a1.815,1.815,0,1,1-1.815,1.815A1.815,1.815,0,0,1,14.25,12.436ZM9.532,4.815l1.815,1.815M9.532,4.815,11.347,3" transform="translate(7497.5 -1840.532)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>

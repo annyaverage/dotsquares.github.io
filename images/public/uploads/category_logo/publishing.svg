@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="Media" transform="translate(0.252)">
+    <rect id="Rectangle_804" data-name="Rectangle 804" width="30" height="30" rx="3" transform="translate(-0.252)" opacity="0"/>
+    <g id="Page-1" transform="translate(5.186 6.247)">
+      <g id="Icon-Set-Filled">
+        <path id="camera" d="M275.507,469.5h-1.876l-.625-1.25c-.368-.727-.56-1.25-1.25-1.25h-7.5c-.69,0-.919.6-1.25,1.25l-.625,1.25H260.5A2.5,2.5,0,0,0,258,472v10a2.5,2.5,0,0,0,2.5,2.5h15.006a2.5,2.5,0,0,0,2.5-2.5V472A2.5,2.5,0,0,0,275.507,469.5Zm-7.5,12.5a5,5,0,1,1,5-5A5,5,0,0,1,268,482.006Zm0-8.753A3.751,3.751,0,1,0,271.755,477,3.752,3.752,0,0,0,268,473.252Z" transform="translate(-258 -467)" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+</svg>

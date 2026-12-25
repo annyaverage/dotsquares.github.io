@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_800" data-name="Rectangle 800" width="20" height="20" transform="translate(647 141)" fill="#fff" stroke="#f48120" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Suport" transform="translate(-647 -141)" clip-path="url(#clip-path)">
+    <g id="headphone-svgrepo-com" transform="translate(643.691 137.691)">
+      <path id="Path_2429" data-name="Path 2429" d="M7.374,20.309A2.374,2.374,0,0,1,5,17.935V14.374a2.374,2.374,0,1,1,4.748,0v3.561A2.374,2.374,0,0,1,7.374,20.309Z" transform="translate(0 1.309)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+      <path id="Path_2430" data-name="Path 2430" d="M17.374,20.309A2.374,2.374,0,0,1,15,17.935V14.374a2.374,2.374,0,1,1,4.748,0v3.561A2.374,2.374,0,0,1,17.374,20.309Z" transform="translate(1.869 1.309)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+      <path id="Path_2431" data-name="Path 2431" d="M21.617,15.682V13.309A8.309,8.309,0,0,0,5,13.309v2.374" fill="none" stroke="#f48120" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

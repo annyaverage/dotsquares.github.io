@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_799" data-name="Rectangle 799" width="20" height="20" transform="translate(877 143)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Digital_marketing" data-name="Digital marketing" transform="translate(-877 -143)" clip-path="url(#clip-path)">
+    <path id="megaphone-svgrepo-com" d="M21.048,4.44H19.436a2.2,2.2,0,0,0-2.2,2.2v.541L5.8,9.637V9.024a.9.9,0,0,0-1.8,0v8.422a.9.9,0,1,0,1.8,0v-.758l11.429,2.454v.541a2.2,2.2,0,0,0,2.2,2.2h1.612a2.2,2.2,0,0,0,2.2-2.2V6.642A2.2,2.2,0,0,0,21.048,4.44ZM5.8,14.835V11.478L17.234,9.024v8.265Zm15.64,4.848a.4.4,0,0,1-.4.4H19.436a.4.4,0,0,1-.4-.4V6.642a.4.4,0,0,1,.4-.4h1.612a.4.4,0,0,1,.4.4Zm-6.653.626a3.373,3.373,0,0,1-6.581-.975,2.334,2.334,0,0,1,.024-.409.906.906,0,0,1,1.011-.782.9.9,0,0,1,.782,1v.18a1.534,1.534,0,0,0,1.564,1.5,1.557,1.557,0,0,0,1.492-1.071.892.892,0,0,1,1.131-.59A.9.9,0,0,1,14.8,20.3Z" transform="translate(873 140.488)" fill="#f48120"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1481" data-name="Rectangle 1481" width="20" height="20" transform="translate(7496 -1841)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_232" data-name="Mask Group 232" transform="translate(-7496 1841)" clip-path="url(#clip-path)">
+    <g id="stack-svgrepo-com" transform="translate(7489.003 -1845.906)">
+      <path id="Path_7541" data-name="Path 7541" d="M11.2,11.474l5.8,2.983a.143.143,0,0,0,.126,0l6.061-2.986a.14.14,0,0,0,0-.249l-5.734-2.93a.56.56,0,0,0-.509,0L11.2,11.225a.14.14,0,0,0,0,.249Z" transform="translate(-0.211)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-width="2"/>
+      <path id="Path_7542" data-name="Path 7542" d="M10.83,32.23l5.952,3.078h.126l6.226-3.078" transform="translate(0 -17.283)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-width="2"/>
+      <path id="Path_7543" data-name="Path 7543" d="M10.83,44.94l5.952,3.078h.126l6.226-3.078" transform="translate(0 -26.437)" fill="none" stroke="#f48120" stroke-linecap="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
